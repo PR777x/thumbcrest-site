@@ -173,3 +173,12 @@ main > .wrap.narrow:first-child, main > .wrap.narrow { padding-top: 36px; }
   .stack td::before { content: attr(data-l); float: left; width: 6em; margin-inline-start: -6.5em; color: var(--muted); font-weight: 600; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Layouts: four phones side by side, the arc first. */
+.layouts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 18px 0 8px; }
+.layout { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 14px; }
+.layout.first { border-color: var(--ember); box-shadow: 0 10px 40px rgba(226, 73, 43, .18); }
+.layout img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.layout h3 { margin: 12px 0 4px; }
+.layout p { margin: 0; color: var(--muted); font-size: 15px; }
+.tag { display: inline-block; vertical-align: middle; font: 700 12px/1 system-ui, sans-serif; letter-spacing: .4px; padding: 4px 8px; border-radius: 999px; background: var(--red); color: #fff; }
